@@ -1,11 +1,12 @@
 ## GM
 
-Cypherpunk-aligned · AI × Ethereum
+Cypherpunk-aligned · AI × Ethereum. I'm pushing back against a runaway digital world.
 
-FDE & DevRel [@lifiprotocol](http://li.fi/)
+- Co-initiator of [LXDAO](https://lxdao.io/), [ETHPanda](https://ethpanda.org/) and [HermesCN](https://hermescn.org/)
+- Building [BetterDefault.ai](https://betterdefault.ai/): good, privacy-protecting defaults for software
+- I run my own setup on [Hermes Agent](https://github.com/NousResearch/hermes-agent) and contribute code to it
+- Previously DevRel Engineer at [LI.FI](https://li.fi/)
 
-Co-initiator [@LXDAO_Official](https://lxdao.io/) [@ETHPanda_Org](http://ethpanda.org/)
+[Manifesto](https://brucexu.xyz/manifesto/) · [brucexu.xyz](https://brucexu.xyz/) · [X](https://x.com/brucexu_eth) · [Telegram](https://t.me/brucexu_eth)
 
-Building with Hermes Agent for digital sovereignty
-
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=brucexu-eth)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub stats](https://github-stats-extended.vercel.app/api?username=brucexu-eth)](https://github.com/stats-organization/github-stats-extended)
